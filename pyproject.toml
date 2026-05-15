@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "spammer"
+version = "0.1.0"
+description = "Identify spam accounts using only has_messaged()."
+authors = ["code-test"]
+readme = "README.md"
+packages = [{ include = "spammer", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pydantic = "^2.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
